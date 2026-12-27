@@ -1,5 +1,5 @@
 build==1.6.1
-jupyterhub==6.2.0
+jupyterhub==6.3.0
 notebook==7.6.6
 pre-commit==4.6.2
 pytest==9.2.0
